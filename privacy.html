@@ -19,7 +19,7 @@
   <section class="card">
     <p class="eyebrow">Privacy policy</p>
     <h1>What Purrwood keeps, and why</h1>
-    <p class="muted">Last updated 6 October 2026.</p>
+    <p class="muted">Last updated 14 November 2026.</p>
     <p>Purrwood is a game. It keeps the least information it can to let you play and to bring your cats back on another phone.
       We run no analytics or tracking of our own, and we never sell your information.</p>
     <p>Two things in the app involve other companies, and this page covers both in full: the <strong>optional ads</strong> you can choose to watch for rewards (shown by Google AdMob), and <strong>crash reports</strong> that help us fix bugs (collected by Sentry).
@@ -49,7 +49,7 @@
     <p>Purrwood has <strong>optional rewarded video ads</strong>: you can tap <em>Play ad</em> for a bonus, such as another go at a daily activity or some Tokens. Nothing in the game requires you to watch one, and there are no ads you did not ask for.</p>
     <p>The ads are provided by <strong>Google AdMob</strong>. When you ask for an ad, Google's advertising software on your phone talks to Google directly. Depending on your choices below, Google may receive and use:</p>
     <ul>
-      <li>on Android, your phone's <strong>advertising ID</strong>, if you allow it and your phone has one (on iPhone, see below: Purrwood does not ask for it);</li>
+      <li>your phone's <strong>advertising identifier</strong>, only if you allow it: on iPhone and iPad, only if you say yes to Apple's tracking question (see below); on Android, if your phone has one and you have not turned it off;</li>
       <li>your <strong>IP address</strong>, from which Google can infer an approximate location;</li>
       <li>information about your device and app, such as the model, system version, language and screen size, and how the ad performed (whether it loaded, was watched or tapped);</li>
       <li>diagnostic information, and signals used to prevent fraud and abuse.</li>
@@ -59,7 +59,7 @@
     <h3>Your choices about ads</h3>
     <ul>
       <li><strong>Consent.</strong> Where the law asks for it (the EEA, the UK, Switzerland and some US states), Google's consent tool asks before any ad is requested. You can say yes or no, and you can change your mind at any time in the app: <strong>Settings → Ad privacy choices</strong>. Depending on what you choose, Google may show only non-personalised ads, or no ad is requested at all.</li>
-      <li><strong>iPhone.</strong> Purrwood does not track you across other companies' apps and websites, and does not ask for Apple's tracking permission, so Google does not get your iPhone's advertising identifier from Purrwood. The consent choices above still apply where they are asked.</li>
+      <li><strong>iPhone and iPad.</strong> When you first open Purrwood, Apple asks whether it may track you across other companies' apps and websites. Only if you say yes can Google receive your device's advertising identifier and show personalised ads. If you say no, ads are never personalised and Google does not get the identifier from Purrwood. You can change your answer at any time in your device's Settings → Privacy &amp; Security → Tracking. The consent choices above still apply where they are asked.</li>
       <li><strong>Android.</strong> You can reset or delete your advertising ID, and turn ad personalisation off, in your phone's Settings (usually Privacy → Ads, but the name varies by phone).</li>
       <li><strong>Skip ads entirely.</strong> Just never tap <em>Play ad</em>.</li>
     </ul>
@@ -86,10 +86,9 @@
     <div class="table-wrap">
     <table>
       <tr><th>Service</th><th>What it does for Purrwood</th><th>What it receives</th></tr>
-      <tr><td><strong>Supabase</strong></td><td>Hosts the account system and your cloud save, and sends sign-in emails</td><td>Your save, random identifier, and email and password hash if you made an account. <a href="https://supabase.com/privacy">Privacy policy</a></td></tr>
+      <tr><td><strong>Supabase</strong></td><td>Hosts the account system and your cloud save, sends sign-in emails, and runs the server code that checks and records purchases</td><td>Your save, random identifier, email and password hash if you made an account, and purchase receipts if you buy something. <a href="https://supabase.com/privacy">Privacy policy</a></td></tr>
       <tr><td><strong>Google AdMob</strong></td><td>Shows the optional rewarded ads and its consent tool</td><td>Device and ad information, and the advertising identifier if you allow it. See <a href="#ads">Ads</a>. <a href="https://policies.google.com/privacy">Privacy policy</a></td></tr>
       <tr><td><strong>Sentry</strong></td><td>Collects crash reports</td><td>The reports described under <a href="#crash-reports">Crash reports</a>. <a href="https://sentry.io/privacy/">Privacy policy</a></td></tr>
-      <tr><td><strong>RevenueCat</strong></td><td>Processes shop purchases, with the App Store and Google Play</td><td>Your random identifier and purchase receipts. No payment details. <a href="https://www.revenuecat.com/privacy/">Privacy policy</a></td></tr>
       <tr><td><strong>Apple</strong> and <strong>Google Play</strong></td><td>Take payment for purchases. Apple also runs Sign in with Apple and Game Center</td><td>What you give them directly. On iPhone, if you connect Game Center, your achievements are sent to Apple under your Apple account</td></tr>
     </table>
     </div>
@@ -117,7 +116,7 @@
     <h2>Your choices</h2>
     <ul>
       <li><strong>Play without an account.</strong> As a guest, nothing about you is stored beyond a random identifier and your save.</li>
-      <li><strong>Choose about ads.</strong> Settings → <em>Ad privacy choices</em> changes your consent at any time. See <a href="#ads">Ads</a> for the phone-level controls.</li>
+      <li><strong>Choose about ads.</strong> Settings → <em>Ad privacy choices</em> changes your consent at any time. On iPhone and iPad, Settings → Privacy &amp; Security → Tracking changes your answer to Apple's tracking question. See <a href="#ads">Ads</a> for the phone-level controls.</li>
       <li><strong>Delete everything.</strong> Settings → <em>Delete account and save</em> removes your account, your save, your ad records and your sign-in details from our systems at once. Uninstalling the app removes the copy on your phone.</li>
       <li><strong>Take your save with you.</strong> Settings can export an encrypted backup file that only your passphrase opens.</li>
       <li><strong>Change or remove your email, or ask about your data.</strong> Contact us using the details below, or delete the account and start again. If you are in the EEA, the UK or a US state with a privacy law, you can ask to see, correct or delete data about you, and to object to its use. Crash reports carry only your random identifier, so include it if you ask for them to be removed.</li>
